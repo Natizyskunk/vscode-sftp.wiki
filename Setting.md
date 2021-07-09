@@ -1,17 +1,16 @@
-There are a handful of settings available for SFTP, and they can be changed by
+There are a handful of settings available for SFTP, and they can be changed:
 
-* On Windows/Linux - File > Preferences > Settings
-* On macOS - Code > Preferences > Settings
-
+- On Windows/Linux: File --> Preferences --> Settings
+- On macOS: Code --> Preferences --> Settings
 
 ## debug
-boolean - Adds debugging output to the SFTP output panel. You can view the logs in `View > Output > sftp`. Change this requires VSCode to reload.
+*boolean*: Adds debugging output to the SFTP output panel.  You can view the login in
+`View --> Output --> SFTP`.  Changing this requires VSCode to be reloaded.
 
-### Default
-false
+**Default**: false
 
 ## downloadWhenOpenInRemoteExplorer
-boolean - Change the default behavior from `View Content` to `Edit in Local` when opening file in Remote Explorer.
+*boolean*: Change the default behavior from `View Content` to `Edit in Local` when opening files
+in the Remote Explorer.
 
-### Default
-false
+**Default**: false
