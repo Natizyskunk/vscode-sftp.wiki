@@ -1,146 +1,133 @@
 ## Full Config
 
 ### name
-string - A string to identify your config.
+*string*: A string to identify your config.
 
 ### context
-string - A path relative to the workspace root folder. Using this when you want to map a subfolder to the remotePath.
+*string*: A path relative to the workspace root folder. Using this when you want to map a subfolder to the remotePath.
 
-#### Default
-workspace root
+**default**: workspace root
 
 ### protocol
-string - sftp or ftp.
+*string*: sftp or ftp.
 
-#### Default
-sftp
+**default**: sftp
 
 ### host
-string - Hostname or IP address of the server.
+*string*: Hostname or IP address of the server.
 
 ### port
-integer - Port number of the server.
+integer: Port number of the server.
 
-#### Default
-22
+**default**: 22
 
 ### username
-string - Username for authentication.
+*string*: Username for authentication.
 
 ### password
-string - Password for password-based user authentication.
+*string*: Password for password-based user authentication.
 
 ### remotePath
-string - The absolute path on remote
+*string*: The absolute path on remote
 
-#### Default
-/
+**default**: /
 
 ### uploadOnSave
-boolean - Upload on every save operation of VS code
+boolean: Upload on every save operation of VS code
 
-#### Default
-false
+**default**: false
 
 ### downloadOnOpen
-boolean - Download the file from the remote server whenever it is opened
+boolean: Download the file from the remote server whenever it is opened
 
-#### Default
-false
+**default**: false
 
 ### syncOption
-object - Config the behavior of `Sync` command.
+object: Config the behavior of `Sync` command.
 
-#### Default
-`{}`
+**default**: `{}`
 
 ### syncOption.delete
-boolean - Delete extraneous files from dest dirs.
+boolean: Delete extraneous files from dest dirs.
 
 ### syncOption.skipCreate
-boolean - Skip creating new files on dest.
+boolean: Skip creating new files on dest.
 
 ### syncOption.ignoreExisting
-boolean - Skip updating files that exist on dest.
+boolean: Skip updating files that exist on dest.
 
 ### syncOption.update
-boolean - Update the dest only if a newer version is on the src filesystem.
+boolean: Update the dest only if a newer version is on the src filesystem.
 
 ### ignore
-string[] - Same behavior as gitignore, all path reltative to context of the current config
+*string*[]: Same behavior as gitignore, all path reltative to context of the current config
 
-#### Default
-[]
+**default**: []
 
 ### ignoreFile
-string - Absolute path to the ignore file or Relative path relative to the workspace root folder.
+*string*: Absolute path to the ignore file or Relative path relative to the workspace root folder.
 
 ### watcher
 object.
 
 ### watcher.files
-string - glob patterns that are watched and when edited outside of the VS cdoe editor are processed. Set `uploadOnSave` to false when you watch everything.
+*string*: glob patterns that are watched and when edited outside of the VS cdoe editor are processed. Set `uploadOnSave` to false when you watch everything.
 
 ### watcher.autoUpload
-boolean - upload when file changed
+boolean: upload when file changed
 
 ### watcher.autoDelete
-boolean - delete when file removed
+boolean: delete when file removed
 
 ### remoteTimeOffsetInHours
-number - The number of hours difference between the local machine and remote/server. (remote minus local)
+number: The number of hours difference between the local machine and remote/server. (remote minus local)
 
-#### Default
-0
+**default**: 0
 
 ### remoteExplorer
 object.
 
 ### remoteExplorer.filesExclude
-string[] - Configure patterns for excluding files and folders. The Remote Explorer decides which files and folders to show or hide based on this setting.
+*string*[]: Configure patterns for excluding files and folders. The Remote Explorer decides which files and folders to show or hide based on this setting.
 
 ### concurrency
-number - Lower concurrency could get more stability because some client/server have some sort of configured/hard coded limit.
+number: Lower concurrency could get more stability because some client/server have some sort of configured/hard coded limit.
 
-#### Default
-4
+**default**: 4
 
 ### connectTimeout
-number - the maximum connection time
+number: the maximum connection time
 
-#### Default
-10000
+**default**: 10000
 
 ### limitOpenFilesOnRemote
-mixed - Limit open file descriptors to the specific number in a remote server. Set to true for using default limit(222). Do not set this unless you have to.
+mixed: Limit open file descriptors to the specific number in a remote server. Set to true for using default limit(222). Do not set this unless you have to.
  
-#### Default
-false
+**default**: false
 
 
 ## SFTP only Config
 
 ### agent
-string - Path to ssh-agent's UNIX socket for ssh-agent-based user authentication. Windows users: set to 'pageant' for authenticating with Pageant or (actual) path to a cygwin "UNIX socket".ld get more stability because some client/server have some sort of configured/hard coded limit.
+*string*: Path to ssh-agent's UNIX socket for ssh-agent-based user authentication. Windows users: set to 'pageant' for authenticating with Pageant or (actual) path to a cygwin "UNIX socket".ld get more stability because some client/server have some sort of configured/hard coded limit.
 
 ### privateKeyPath
-string - Absolute path to user private key.
+*string*: Absolute path to user private key.
 
 ### passphrase
-mixed - For an encrypted private key, this is the passphrase string used to decrypt it. Set to true for enable passphrase dialog. This will prevent from using cleartext passphrase in this config.
+mixed: For an encrypted private key, this is the passphrase string used to decrypt it. Set to true for enable passphrase dialog. This will prevent from using cleartext passphrase in this config.
 
 ### interactiveAuth
-boolean - Set to true for enable verifyCode dialog. Keyboard interaction authentication mechanism. For example using Google Authentication (Multi factor)
+boolean: Set to true for enable verifyCode dialog. Keyboard interaction authentication mechanism. For example using Google Authentication (Multi factor)
 
 Note: _(requires the server to have keyboard-interactive authentication enabled)_
 
-#### Default
-false
+**default**: false
 
 ### algorithms
 Explicit overrides for the default transport layer algorithms used for the connection.
 
-#### Default
+**default**:
 ```js
 algorithms: {
   "kex": [
@@ -176,16 +163,14 @@ algorithms: {
 ### sshConfigPath
 Absolute path to your SSH config file.
 
-#### Default
-~/.ssh/config
+**default**: ~/.ssh/config
 
 ## FTP only Config
 
 ### secure
-mixed - Set to true for both control and data connection encryption, 'control' for control connection encryption only, or 'implicit' for implicitly encrypted control connection (this mode is deprecated in modern times, but usually uses port 990)
+mixed: Set to true for both control and data connection encryption, 'control' for control connection encryption only, or 'implicit' for implicitly encrypted control connection (this mode is deprecated in modern times, but usually uses port 990)
 
-#### Default
-false
+**default**: false
 
 ### secureOptions
 Additional options to be passed to tls.connect(). see https://nodejs.org/api/tls.html#tls_tls_connect_options_callback
