@@ -4,3 +4,4 @@
     - [SFTP](https://github.com/Natizyskunk/vscode-sftp/wiki/SFTP-only-Config)
     - [FTP(s)](https://github.com/Natizyskunk/vscode-sftp/wiki/FTP(s)-only-Config)
 3. [Commands](https://github.com/Natizyskunk/vscode-sftp/wiki/Commands)
+4. [FAQ](https://github.com/Natizyskunk/vscode-sftp/wiki/FAQ)
