@@ -42,6 +42,11 @@ while the file is still being uploaded (is incomplete).
 
 **Default**: true
 
+## openSsh
+*boolean*: Enable atomic file uploads (only supported by openSSH servers). if set to true, the `useTempFile` option must also be set to true.
+
+**Default**: false
+
 ## downloadOnOpen
 *boolean*: Download the file from the remote server whenever it is opened.
 
