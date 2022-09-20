@@ -1,3 +1,5 @@
+# Commands
+
 ## SFTP: Config
 Create a new config file for a project.
 
@@ -11,7 +13,7 @@ func(profileName: string)
 Upload the current file.
 
 ## SFTP: Upload Changed Files
-Upload all files changed or created since the last commit to your Git. <br>
+Upload all files changed or created since the last commit to your Git.
 Can be called by default keyboard shortcut `Ctrl+Alt+U`.
 
 ## SFTP: Upload Active Folder
