@@ -1,3 +1,5 @@
+# Common commands
+
 ## SFTP: Config
 Create a new config file for a project.
 
@@ -60,7 +62,7 @@ Open a terminal in VSCode and auto login to a specific server.
 
 ***
 
-# Alt Commands
+# Alt commands
 An alternative command can be found when pressing `Alt` while opening a menu.
 
 ## Force Download
