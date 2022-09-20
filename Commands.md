@@ -1,5 +1,3 @@
-# Commands
-
 ## SFTP: Config
 Create a new config file for a project.
 
