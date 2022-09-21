@@ -1,5 +1,5 @@
 1. [Setting](https://github.com/Natizyskunk/vscode-sftp/wiki/Setting)
-2. [Config](https://github.com/Natizyskunk/vscode-sftp/wiki/Configuration)
+2. [Configuration](https://github.com/Natizyskunk/vscode-sftp/wiki/Configuration)
     - [Common](https://github.com/Natizyskunk/vscode-sftp/wiki/Common-Configuration)
     - [SFTP](https://github.com/Natizyskunk/vscode-sftp/wiki/SFTP-only-Configuration)
     - [FTP(s)](https://github.com/Natizyskunk/vscode-sftp/wiki/FTP(s)-only-Configuration)
